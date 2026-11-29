@@ -3,6 +3,7 @@ layout: default
 title: Resources
 ---
 {% include nav.html %}
+
 Sources, readings, and tools that helped with this project.
 <div role="group" aria-label="Filter resources by category">
 <button type="button" data-filter="all" aria-pressed="true">All</button>
