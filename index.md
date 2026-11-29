@@ -9,7 +9,7 @@ A spatial history of the Bronx and the infrastructure decisions that shaped it i
 
 ## The Map
 
-<iframe src="map/" width="100%" height="520"
+<iframe src="map/" width="120%" height="520"
 style="border:1px solid #ccc; border-radius:8px;"></iframe>
 
 [Read the essay](essay.html)
