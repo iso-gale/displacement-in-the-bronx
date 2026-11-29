@@ -5,7 +5,7 @@ layout: default
 
 # Doubly Displaced: The 1940s to 1970s in the Bronx
 
-A spatial history of displacement surrounding infrastructure decisions in the Bronx, with a focus on the economic ramifications of the Cross-Bronx Expressway as a necessary predecessor for the Bronx Fires.
+A spatial history of displacement surrounding infrastructure decisions in the Bronx, with a focus on the economic ramifications of the Cross-Bronx Expressway as a necessary predecessor for the conditions that led to the Bronx insurance fires.
 
 ## The Map
 
