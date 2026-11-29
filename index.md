@@ -3,9 +3,9 @@ layout: default
 ---
 {% include nav.html %}
 
-# The Bronx: 1940s-1970s
+# Doubly Displaced: The 1940s to 1970s in the Bronx
 
-A spatial history of the Bronx and the infrastructure decisions that shaped it into what we know in the modern day.
+A spatial history of displacement surrounding infrastructure decisions in the Bronx, with a focus on the economic ramifications of the Cross-Bronx Expressway as a necessary predecessor for the Bronx Fires.
 
 ## The Map
 
