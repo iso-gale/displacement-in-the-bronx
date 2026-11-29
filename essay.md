@@ -24,3 +24,5 @@ Something that the map is incapable of showing is where people went after the fi
 
 The law restricted migration.[^1]
 [^1]: Author, *Title* (Publisher, Year), page.
+
+[Works Cited](bibliography.html)
