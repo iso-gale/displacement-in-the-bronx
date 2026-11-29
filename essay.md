@@ -4,7 +4,7 @@ title: Spatial Analysis of Bronx Infrastructure
 ---
 {% include nav.html %}
 
-#Spatial Analysis of Bronx Infrastructure
+# Spatial Analysis of Bronx Infrastructure
 
 The Cross-Bronx Expressway was connected to other places within the Bronx by internal and causal relationships, suggesting that the Expressway had a distinct impact on the region as a whole.
 
