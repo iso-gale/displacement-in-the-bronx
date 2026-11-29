@@ -9,8 +9,7 @@ Sources, readings, and tools that helped with this project.
 <button type="button" data-filter="all" aria-pressed="true">All</button>
 {% assign cats = site.data.resources | map: "category" | uniq | sort %}
 {% for c in cats %}
-<button type="button" data-filter="{{ c | slugify }}" aria-
-pressed="false">{{ c }}</button>
+<button type="button" data-filter="{{ c | slugify }}" aria-pressed="false">{{ c }}</button>
 {% endfor %}
 </div>
 <ul style="list-style:none; padding-left:0;">
