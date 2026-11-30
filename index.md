@@ -18,6 +18,7 @@ style="border:1px solid #ccc; border-radius:8px;"></iframe>
 
 
 ---
+
 ## Understanding the Map
 
 [Read the full essay](essay.html)
