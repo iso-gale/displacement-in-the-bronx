@@ -7,6 +7,10 @@ layout: default
 
 A spatial history of displacement surrounding infrastructure decisions in the Bronx, with a focus on the economic ramifications of the Cross-Bronx Expressway as a necessary predecessor for the conditions that led to the Bronx insurance fires.
 
+## Introduction
+
+Displacement events are an unfortunate but not entirely uncommon aspect of life; it is by no means a ridiculous thought that someone may be displaced once in their years by something beyond their control. What _is_ uncommon is for two major manmade displacement events to happen within a thirty year span. 
+
 ## The Map
 
 <iframe src="map/" width="130%" height="720"
