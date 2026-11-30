@@ -29,7 +29,7 @@ style="border:1px solid #ccc; border-radius:8px;"></iframe>
 
 [Read the full essay](essay.html)
 
-<img src=" images/cross_bronx_expressway.jpg" alt="Alt text" style="max-width: 100%; height: auto; width: 400px;">
+![a short caption] <img src=" images/cross_bronx_expressway.jpg" alt="Alt text" style="max-width: 100%; height: auto; width: 400px;">
 
 ![a short caption](images/cross_bronx_expressway.jpg)
 
