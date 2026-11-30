@@ -10,7 +10,9 @@ The Cross-Bronx Expressway was connected to other places within the Bronx by int
 
 One of the main things that the map shows is the connection between the most severe economic areas of impact from the Cross-Bronx Expressway and the areas with the most affected housing stock from the fires of the 1970s. Notably, the areas with the most economic consequences from the Expressway were the areas that later engaged in "planned shrinkage", the purposeful closure of essential municipal infrastructure (such as firehouses) to push people away from an area. This demonstrates that the consequences of the Expressway were direct and necessary predecessors to the conditions that created the arson epidemic in the Bronx.
 
-> This demonstrates that the consequences of the Expressway were direct and necessary predecessors to the conditions that created the arson epidemic in the Bronx.
+> ### Heading within Block Quote?
+>
+>This demonstrates that the consequences of the Expressway were direct and necessary predecessors to the conditions that created the arson epidemic in the Bronx.
 >
 > Author, *Title* (Year), page.[^3]
 
