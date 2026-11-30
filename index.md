@@ -5,11 +5,13 @@ layout: default
 
 # Doubly Displaced: The 1940s to 1970s in the Bronx
 
-A spatial history of displacement surrounding infrastructure decisions in the Bronx, with a focus on the economic ramifications of the Cross-Bronx Expressway as a necessary predecessor for the conditions that led to the Bronx insurance fires.
+A spatial history of displacement surrounding infrastructure decisions in the Bronx from the 1940s through the 1970s.
 
 ## Introduction
 
-Displacement events are an unfortunate but not entirely uncommon aspect of life; it is by no means a ridiculous thought that someone may be displaced once in their years by something beyond their control. What _is_ uncommon is for two major manmade displacement events to happen within a thirty year span. 
+Displacement events are an unfortunate but not entirely uncommon aspect of life; it is by no means a ridiculous thought that someone may be displaced once in their years by something beyond their control. What _is_ uncommon is for two major manmade displacement events to happen within a thirty year span. The Bronx, between the mid 1940s to the late 1970s, experienced not only an almost entire demographic turnover, but also the fleeing of residents en-masse, with some areas losing up to two-thirds of their residents.[^1] This is due to two major displacement events: the construction of the Cross-Bronx Expressway starting in 1948, and the Bronx insurance fires starting in the early 1970s. I, along with a growing number of scholars, are of the opinion that the socioeconomic ramifications of the Cross-Bronx Expressway directly led to the conditions under which the insurance fraud fires in the Bronx were born; that is to say, the first displacement event was a necessary precursor to creating the second.
+
+[^1]: Rose, Joel. “On Location: ‘Fort Apache,’ a War Zone in the Bronx.” NPR, August 24, 2011.
 
 ## The Map
 
