@@ -12,7 +12,7 @@ A spatial history of displacement surrounding infrastructure decisions in the Br
 <iframe src="map/" width="130%" height="720"
 style="border:1px solid #ccc; border-radius:8px;"></iframe>
 
-
+---
 
 > Note: the economic impact areas (pictured on the map in teal) represent the areas that suffered the most economic consequences due to the construction of the Cross-Bronx Expressways, whereas the areas hit by flight and fires (pictured in orange) are associated with the Bronx insurance fires, the second major displacement event faced by the Borough.
 
