@@ -4,7 +4,7 @@ title: Resources
 ---
 {% include nav.html %}
 
-Sources, readings, and tools that helped with this project.
+Particularly enlightening resources for further research.
 <div role="group" aria-label="Filter resources by category">
 <button type="button" data-filter="all" aria-pressed="true">All</button>
 {% assign cats = site.data.resources | map: "category" | uniq | sort %}
