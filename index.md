@@ -27,9 +27,11 @@ style="border:1px solid #ccc; border-radius:8px;"></iframe>
 
 ## Understanding the Map
 
+The focal point of this map is, of course, the Cross-Bronx Expressway. The line of the Expressway anchors the connecting lines flowing outwards, all of which lead to a point or polygon. Each point represents a place or event related to the Bronx displacement events, while the polygons map areas that were particularly affected by specific factors. By looking at the relationship of the polygons to each other, a correlation between these two displacement events starts to become fairly obvious; the points within the Bronx serve to contextualize this relationship further.
+
 [Read the full essay](essay.html)
 
-![a short caption] <img src=" images/cross_bronx_expressway.jpg" alt="Alt text" style="max-width: 100%; height: auto; width: 400px;">
+<img src=" images/cross_bronx_expressway.jpg" alt="Alt text" style="max-width: 100%; height: auto; width: 400px;"> ![a short caption] 
 
 ![a short caption](images/cross_bronx_expressway.jpg)
 
