@@ -13,7 +13,7 @@
    "properties": {
     "Name": "East Tremont",
     "Date": "1960s",
-    "Description": "Historic, vibrant neighborhood that was a hotspot for Jewish, Italian, and Irish families. <br><img src='../images/east-tremont-destruction.jpg' width='220' alt='The demolition of East Tremont to make space for the Cross-Bronx Expressway.'>",
+    "Description": "Historic, vibrant neighborhood that was an economic and social hotspot for Jewish, Italian, and Irish families. The destruction of East Tremont for the Expressway's construction displaced thousands, as well as destroying seven synagogues in the neightorhood.",
     "Type": "within"
    },
    "geometry": {
@@ -76,8 +76,8 @@
    "type": "Feature",
    "properties": {
     "Name": "Harlem",
-    "Date": "1960s",
-    "Description": "In the 1960s, many Black families moved from Harlem to the Bronx.",
+    "Date": "1950s",
+    "Description": "In the 1950s, many Black families moved from Harlem to the Bronx, seeking upwards mobility after World War II.",
     "Type": "connected"
    },
    "geometry": {
@@ -109,7 +109,7 @@
    "properties": {
     "Name": "Manhattan",
     "Date": "1950s",
-    "Description": "The destruction of the 3rd Avenue Elevated Line cut off the Bronx from Manhattan, leading to property values plummetting.",
+    "Description": "The destruction of the 3rd Avenue Elevated Line cut off the Bronx from Manhattan, leading to property values plummetting within the Bronx and opportunities for upwards mobility decreasing.",
     "Type": "connected"
    },
    "geometry": {
@@ -148,7 +148,7 @@
    "properties": {
     "Name": "\"Fort Apache\" - The 41st Precinct",
     "Date": "1914-1993",
-    "Description": "This was the home of the NYPD's 41st Precinct, nicknamed \"Fort Apache\" during the 1970s.",
+    "Description": "This was the home of the NYPD's 41st Precinct, nicknamed \"Fort Apache\" during the 1970s. The precinct was known for a harsh style of policing, meant more to control the neighborhood than protect it.",
     "Type": "within"
    }
   },
