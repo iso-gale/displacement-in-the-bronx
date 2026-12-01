@@ -31,7 +31,9 @@ The focal point of this map is, of course, the Cross-Bronx Expressway. The line 
 
 [Read the full essay](essay.html)
 
-<img src=" images/cross_bronx_dev.jpg" alt="Alt text" style="max-width: 100%; height: auto; width: 400px;"> ![An initial development map of the Cross-Bronx Expressway, at the time referred to as the Thruway.[^2]]  
+<img src=" images/cross_bronx_dev.jpg" style="max-width: 100%; height: auto; width: 400px;"> 
+*An initial development map of the Cross-Bronx Expressway, at the time referred to as the Thruway.[^2]*  
+
 [^2]: Google Creative Commons
 
 ![a short caption](images/cross_bronx_expressway.jpg)
