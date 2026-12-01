@@ -4,6 +4,10 @@ title: Spatial Analysis of Bronx Infrastructure
 ---
 {% include nav.html %}
 
+## Understanding the Map
+
+The focal point of this map is, of course, the Cross-Bronx Expressway. The line of the Expressway anchors the connecting lines flowing outwards, all of which lead to a point or polygon. Each point represents a place or event related to the Bronx displacement events, while the polygons map areas that were particularly affected by specific factors. By looking at the relationship of the polygons to each other, a correlation between these two displacement events starts to become fairly obvious; the points within the Bronx serve to contextualize this relationship further.
+
 # Spatial Analysis of Bronx Infrastructure
 
 The Cross-Bronx Expressway was connected to other places within the Bronx by internal and causal relationships, suggesting that the Expressway had a distinct impact on the region as a whole.
@@ -18,7 +22,7 @@ One of the main things that the map shows is the connection between the most sev
 
 Another important aspect of the map is the overlap of the polygon that displays fires and high-flight areas, the polygon displaying the worst singular fire event, and the polygon that shows the Foxhurst area: the region that was under the "protection" of the 41st Precinct. The 41st Precinct famously had the attitude of it being them versus the region, and policed in a way that was consistent with that attitude. However, despite their intensity and often extrajudicial actions, the worst of the fires took place within that region, proving the importance of municipal and social infrastructure.
 
-## Data and credits
+## Credits
 One of the best sources for this project has been Born in Flames by Bench Ansfield. It is one of the definitive works of scholarship on the Bronx fires, and has been immensely helpful in guiding my research. I have also used The Powerbroker by Robert Caro, a fantastic history of New York infrastructure and biography of Robert Moses in one. Beyond these two exhaustive sources, I have utilized myriad articles from a variety of sources (the best of which will be included in the resources tab), as well as accessing digitized lists and census data to assist with putting numbers to estimated locations and tracking municipal closures. 
 
 ## What my map cannot show
