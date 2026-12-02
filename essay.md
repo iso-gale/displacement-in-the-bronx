@@ -48,6 +48,12 @@ The areas hardest hit by the insurance fraud fires (and resulting fleeing) align
 >
 >Immerwahr, “Did Racial Capitalism Set the Bronx on Fire?", 2025 [^12]
 
+The last aspect of the map I would like to highlight is the overlap of the polygons that display fires and high-flight areas, the polygon displaying the worst singular area for fire events (the intersection of Charlotte Street and Boston Road), and the polygon that shows the Foxhurst area: the region that was under the “protection” of the 41st Precinct. The 41st Precinct famously had the attitude of it being them versus the region, and policed in a way that was consistent with that attitude.[^13] However, despite their intensity and often extrajudicial actions, the worst of the fires took place within that region, proving the importance of municipal and social infrastructure: the exact things that had existed in troves before the Expressway.
+
+<img src=" images/broken_promises.jpg" style="max-width: 100%; height: auto; width: 500px;"> 
+
+*Art on a burnt-out building on Charlotte Street, a road that came to be known nationally as a symbol of urban decay.*[^14]
+
 [^6]: Syedda, Qudsiya. “A Split City: The Destruction of the South Bronx.” Environmental Inequality History in America. Accessed October 12, 2026. https://ejhistory.com/cross-bronx-expressway/.
 [^7]: Syedda, “A Split City”.
 [^8]: “Historical Survey.” Bronx Synagogues - Historical Survey. Accessed September 29, 2026. http://www.bronxsynagogues.org/ic/bronxsyn/survey.html.
@@ -55,6 +61,8 @@ The areas hardest hit by the insurance fraud fires (and resulting fleeing) align
 [^10]: The National Archives
 [^11]: “Urban Desertification, Public Health and Public Order: ‘Planned Shrinkage’, Violent Death, Substance Abuse and AIDS in the Bronx.” National Center for Biotechnology Information. https://pubmed.ncbi.nlm.nih.gov/2244222/.
 [^12]: Immerwahr, “Did Racial Capitalism Set the Bronx on Fire?”.
+[^13]: Rose, “On Location: ‘Fort Apache’” NPR.
+[^14]: John Fekner
 
 
 ## Credits
