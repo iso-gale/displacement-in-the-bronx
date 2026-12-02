@@ -30,15 +30,17 @@ The focal point of this map is, of course, the Cross-Bronx Expressway. The line 
 [^4]: “A Quick History of the Iconic Borough - the New Bronx.” CooperatorNews New York, The Co-op & Condo Monthly. https://cooperatornews.com/article/the-new-bronx.
 ## Spatial Analysis of Bronx Infrastructure
 
-The Cross-Bronx Expressway was connected to other places within the Bronx by internal and causal relationships, suggesting that the Expressway had a distinct impact on the region as a whole.
+The Cross-Bronx Expressway was, in theory, something meant to connect people. Instead, it cut the Bronx off. [^4] The construction greatly reduced rail service to the Bronx, which was devastating to those who worked outside the borough, especially those who worked in Manhattan.[^5] For those who worked inside the borough, things were not much better; the destruction of East Tremont was a huge blow to the local economy, as people lost their stores, homes, and places of worship.[^6] The South Bronx was also extremely negatively impacted by the Expressway; eminent domain pushed thousands out of their homes and their businesses. In addition, the Expressway cutting directly through caused property value to plummet, leading to an incredible level of disinvestment in the once vibrant neighborhood.[^7] These highly affected areas, deigned Economic Impact Areas, are notated in teal on the map. It would not be an exaggeration to describe the construction as the killing blow to what many still reminisce on as the golden era of the Bronx.
 
-One of the main things that the map shows is the connection between the most severe economic areas of impact from the Cross-Bronx Expressway and the areas with the most affected housing stock from the fires of the 1970s. Notably, the areas with the most economic consequences from the Expressway were the areas that later engaged in "planned shrinkage", the purposeful closure of essential municipal infrastructure (such as firehouses) to push people away from an area. This demonstrates that the consequences of the Expressway were direct and necessary predecessors to the conditions that created the arson epidemic in the Bronx.
+<img src=" images/cbe_interchange.jpg" style="max-width: 100%; height: auto; width: 300px;">
 
->Sample Block Quote
->
-> Author, *Title* (Year), page.[^3]
+*One of the most expensive interchanges to build on the Cross-Bronx Expressway.*[^8]
 
-Another important aspect of the map is the overlap of the polygon that displays fires and high-flight areas, the polygon displaying the worst singular fire event, and the polygon that shows the Foxhurst area: the region that was under the "protection" of the 41st Precinct. The 41st Precinct famously had the attitude of it being them versus the region, and policed in a way that was consistent with that attitude. However, despite their intensity and often extrajudicial actions, the worst of the fires took place within that region, proving the importance of municipal and social infrastructure.
+[^4]: Syedda, Qudsiya. “A Split City: The Destruction of the South Bronx.” Environmental Inequality History in America. Accessed October 12, 2026. https://ejhistory.com/cross-bronx-expressway/.
+[^5]: Syedda, “A Split City”.
+[^6]: “Historical Survey.” Bronx Synagogues - Historical Survey. Accessed September 29, 2026. http://www.bronxsynagogues.org/ic/bronxsyn/survey.html.
+[^7]: “The Past, Present and Future of the Cross Bronx Expressway,” FORDHAM POLITICAL REVIEW, October 17, 2025, https://fordhampoliticalreview.org/the-past-present-and-future-of-the-cross-bronx-expressway/.
+[^8]: The National Archives
 
 ## Credits
 One of the best sources for this project has been Born in Flames by Bench Ansfield. It is one of the definitive works of scholarship on the Bronx fires, and has been immensely helpful in guiding my research. I have also used The Powerbroker by Robert Caro, a fantastic history of New York infrastructure and biography of Robert Moses in one. Beyond these two exhaustive sources, I have utilized myriad articles from a variety of sources (the best of which will be included in the resources tab), as well as accessing digitized lists and census data to assist with putting numbers to estimated locations and tracking municipal closures. 
