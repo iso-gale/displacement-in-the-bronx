@@ -12,7 +12,7 @@ Displacement events are an unfortunate but not entirely uncommon aspect of life;
 >
 > Immerwahr, “Did Racial Capitalism Set the Bronx on Fire?", 2025 [^2]
 
-<img src=" images/burning_building.jpg" style="max-width: 100%; height: auto; width: 500px;"> 
+<img src=" images/burning_building.jpg" style="max-width: 100%; height: auto; width: 300px;"> 
 
 *A building in the South Bronx, consumed by flames.*[^3]
 
