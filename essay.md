@@ -56,6 +56,11 @@ The last aspect of the map I would like to highlight is the overlap of the polyg
 
 Despite written word being able to communicate a logical cause and effect fairly easily, there is an argument to be made for being able to visualize the spatial relationships involved. With every additional point I added to this map, there was a stronger understanding and tie to the story I was trying to tell, as opposed to writing a linear narrative. Seeing how clearly these two displacement events overlapped spatially is something that simply cannot be achieved in the same way with any other medium.
 
+
+<img src=" images/hip_hop_fires.jpg" style="max-width: 100%; height: auto; width: 500px;"> 
+
+*A map showing the percentage of housing units lost in each individual subsection of the Bronx as well as key places for the flourishing hip hop scene.*[^15]
+
 [^6]: Syedda, Qudsiya. “A Split City: The Destruction of the South Bronx.” Environmental Inequality History in America. Accessed October 12, 2026. https://ejhistory.com/cross-bronx-expressway/.
 [^7]: Syedda, “A Split City”.
 [^8]: “Historical Survey.” Bronx Synagogues - Historical Survey. Accessed September 29, 2026. http://www.bronxsynagogues.org/ic/bronxsyn/survey.html.
@@ -65,7 +70,7 @@ Despite written word being able to communicate a logical cause and effect fairly
 [^12]: Immerwahr, “Did Racial Capitalism Set the Bronx on Fire?”.
 [^13]: Rose, “On Location: ‘Fort Apache’” NPR.
 [^14]: John Fekner
-
+[^15]: Nonstop Metropolis
 
 ## Credits
 One of the best sources for this project has been Born in Flames by Bench Ansfield. It is one of the definitive works of scholarship on the Bronx fires, and has been immensely helpful in guiding my research. I have also used The Powerbroker by Robert Caro, a fantastic history of New York infrastructure and biography of Robert Moses in one. Beyond these two exhaustive sources, I have utilized myriad articles from a variety of sources (the best of which will be included in the resources tab), as well as accessing digitized lists and census data to assist with putting numbers to estimated locations and tracking municipal closures. 
