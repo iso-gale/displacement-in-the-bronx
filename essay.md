@@ -20,6 +20,12 @@ Displacement events are an unfortunate but not entirely uncommon aspect of life;
 [^2]: Daniel Immerwahr, “Did Racial Capitalism Set the Bronx on Fire?", The New Yorker, August 18, 2025, https://www.newyorker.com/magazine/2025/08/25/born-in-flames-the-business-of-arson-and-the-remaking-of-the-american-city-bench-ansfield-book-review.
 [^3]: Alain Le Garsmeur
 
+## What were the Bronx Insurance Fires?
+
+The Bronx insurance fires were largely caused by landlords deliberately setting their own buildings on fire for insurance payouts. FAIR plans (Fair Access to Insurance Requirements) were state-backed insurance programs created to keep property insurance available in cities after insurers threatened to withdraw, while preventing race and location from being used to deny coverage. In practice, coverage remained worse and more expensive in Black and Latino neighborhoods, and inflated fire-insurance policies could give landlords a financial incentive to burn buildings.⁠⁠ In disinvested neighborhoods, buildings could be worth little on the mortgage market but insured for much more so arson could be more profitable than maintaining or selling them. Weak investigation and enforcement let the practice continue, while insurers could absorb or pass on losses.⁠ Incredibly callously, policymakers watched the Bronx burn and accused the tenants of setting their own homes ablaze, due to a mixture of racism, classism, and apathy.⁠
+
+[^⁠
+
 ## Understanding the Map
 
 The focal point of this map is, of course, the Cross-Bronx Expressway. The line of the Expressway anchors the connecting lines flowing outwards, all of which lead to a point or polygon. Each point represents a place or event related to the Bronx displacement events, while the polygons map areas that were particularly affected by specific factors. By looking at the relationship of the polygons to each other, a correlation between these two displacement events starts to become fairly obvious; the points within the Bronx serve to contextualize this relationship further.
