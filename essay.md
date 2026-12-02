@@ -12,17 +12,22 @@ Displacement events are an unfortunate but not entirely uncommon aspect of life;
 >
 > Immerwahr, “Did Racial Capitalism Set the Bronx on Fire?", 2025 [^2]
 
+<img src=" images/burning_building.jpg" style="max-width: 100%; height: auto; width: 500px;"> 
+
+*A building in the South Bronx, consumed by flames.*[^3]
+
 [^1]: Rose, Joel. “On Location: ‘Fort Apache,’ a War Zone in the Bronx.” NPR, August 24, 2011.
 [^2]: Daniel Immerwahr, “Did Racial Capitalism Set the Bronx on Fire?", The New Yorker, August 18, 2025, https://www.newyorker.com/magazine/2025/08/25/born-in-flames-the-business-of-arson-and-the-remaking-of-the-american-city-bench-ansfield-book-review.
+[^3]: Alain Le Garsmeur
 
 ## Understanding the Map
 
 The focal point of this map is, of course, the Cross-Bronx Expressway. The line of the Expressway anchors the connecting lines flowing outwards, all of which lead to a point or polygon. Each point represents a place or event related to the Bronx displacement events, while the polygons map areas that were particularly affected by specific factors. By looking at the relationship of the polygons to each other, a correlation between these two displacement events starts to become fairly obvious; the points within the Bronx serve to contextualize this relationship further.
 > #### What the Map Doesn't Show
 >
->Unfortunately, the map is not capable of accurately mapping the demographic changes and fully tracking the flow of people in and out of the Bronx, especially during the fires. This is in part due to technological limitations, but also in large part due to the fact that there simply are not comprehensive enough records. Due to the chaos of the time and the fact that many families were displaced multiple times, often in fairly quick succession, the records of where people went and settled permanently are incredibly limited. Even though it is not explicitly mapped, it is incredibly important to keep in consideration the demographic shift from primarily Jewish, Italian, and Irish residents in the 1940s to a majority African-American and Puerto Rican population by the 1960s[^3]. The major similarity between why these manmade displacement events were feasible was because both of them happened to communities that were not lining the pockets of those in power.
+>Unfortunately, the map is not capable of accurately mapping the demographic changes and fully tracking the flow of people in and out of the Bronx, especially during the fires. This is in part due to technological limitations, but also in large part due to the fact that there simply are not comprehensive enough records. Due to the chaos of the time and the fact that many families were displaced multiple times, often in fairly quick succession, the records of where people went and settled permanently are incredibly limited. Even though it is not explicitly mapped, it is incredibly important to keep in consideration the demographic shift from primarily Jewish, Italian, and Irish residents in the 1940s to a majority African-American and Puerto Rican population by the 1960s[^4]. The major similarity between why these manmade displacement events were feasible was because both of them happened to communities that were not lining the pockets of those in power.
 
-[^3]: “A Quick History of the Iconic Borough - the New Bronx.” CooperatorNews New York, The Co-op & Condo Monthly. https://cooperatornews.com/article/the-new-bronx.
+[^4]: “A Quick History of the Iconic Borough - the New Bronx.” CooperatorNews New York, The Co-op & Condo Monthly. https://cooperatornews.com/article/the-new-bronx.
 ## Spatial Analysis of Bronx Infrastructure
 
 The Cross-Bronx Expressway was connected to other places within the Bronx by internal and causal relationships, suggesting that the Expressway had a distinct impact on the region as a whole.
