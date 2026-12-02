@@ -38,7 +38,7 @@ The focal point of this map is, of course, the Cross-Bronx Expressway. The line 
 
 The Cross-Bronx Expressway was, in theory, something meant to connect people. Instead, it cut the Bronx off. [^6] The construction greatly reduced rail service to the Bronx, which was devastating to those who worked outside the borough, especially those who worked in Manhattan.[^7] For those who worked inside the borough, things were not much better; the destruction of East Tremont was a huge blow to the local economy, as people lost their stores, homes, and places of worship.[^8] The South Bronx was also extremely negatively impacted by the Expressway; eminent domain pushed thousands out of their homes and their businesses. In addition, the Expressway cutting directly through caused property value to plummet, leading to an incredible level of disinvestment in the once vibrant neighborhood.[^9] These highly affected areas, deigned Economic Impact Areas, are notated in teal on the map. It would not be an exaggeration to describe the construction as the killing blow to what many still reminisce on as the golden era of the Bronx.
 
-<img src=" images/cbe_interchange.jpg" style="max-width: 100%; height: auto; width: 300px;">
+<img src=" images/cbe_interchange.jpg" style="max-width: 100%; height: auto; width: 500px;">
 
 *One of the most expensive interchanges to build on the Cross-Bronx Expressway.*[^10]
 
@@ -50,14 +50,14 @@ The areas hardest hit by the insurance fraud fires (and resulting fleeing) align
 
 The last aspect of the map I would like to highlight is the overlap of the polygons that display fires and high-flight areas, the polygon displaying the worst singular area for fire events (the intersection of Charlotte Street and Boston Road), and the polygon that shows the Foxhurst area: the region that was under the “protection” of the 41st Precinct. The 41st Precinct famously had the attitude of it being them versus the region, and policed in a way that was consistent with that attitude.[^13] However, despite their intensity and often extrajudicial actions, the worst of the fires took place within that region, proving the importance of municipal and social infrastructure: the exact things that had existed in troves before the Expressway.
 
-<img src=" images/broken_promises.jpg" style="max-width: 100%; height: auto; width: 500px;"> 
+<img src=" images/broken_promises.jpg" style="max-width: 100%; height: auto; width: 600px;"> 
 
 *Art on a burnt-out building on Charlotte Street, a road that came to be known nationally as a symbol of urban decay.*[^14]
 
 Despite written word being able to communicate a logical cause and effect fairly easily, there is an argument to be made for being able to visualize the spatial relationships involved. With every additional point I added to this map, there was a stronger understanding and tie to the story I was trying to tell, as opposed to writing a linear narrative. Seeing how clearly these two displacement events overlapped spatially is something that simply cannot be achieved in the same way with any other medium.
 
 
-<img src=" images/hip_hop_fires_map.jpg" style="max-width: 100%; height: auto; width: 600px;"> 
+<img src=" images/hip_hop_fires_map.jpg" style="max-width: 100%; height: auto; width: 800px;"> 
 
 *A map showing the percentage of housing units lost in each individual subsection of the Bronx as well as key places for the flourishing hip hop scene.*[^15]
 
