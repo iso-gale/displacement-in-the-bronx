@@ -10,10 +10,10 @@ Displacement events are an unfortunate but not entirely uncommon aspect of life;
 
 > “The immolation of the Bronx was all the more staggering because, a generation before, it had been filled with upwardly mobile residents in sturdy homes.”
 >
-> Immerwahr, *The New Yorker*, 2025 [^2]
+> Immerwahr, “Did Racial Capitalism Set the Bronx on Fire?", 2025 [^2]
 
-[^1}:
-[^2]: Daniel Immerwahr, “Did Racial Capitalism Set the Bronx on Fire?,” The New Yorker, August 18, 2025, https://www.newyorker.com/magazine/2025/08/25/born-in-flames-the-business-of-arson-and-the-remaking-of-the-american-city-bench-ansfield-book-review.
+[^1]: Rose, Joel. “On Location: ‘Fort Apache,’ a War Zone in the Bronx.” NPR, August 24, 2011.
+[^2]: Daniel Immerwahr, “Did Racial Capitalism Set the Bronx on Fire?", The New Yorker, August 18, 2025, https://www.newyorker.com/magazine/2025/08/25/born-in-flames-the-business-of-arson-and-the-remaking-of-the-american-city-bench-ansfield-book-review.
 
 ## Understanding the Map
 
