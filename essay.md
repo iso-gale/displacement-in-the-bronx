@@ -11,6 +11,10 @@ Displacement events are an unfortunate but not entirely uncommon aspect of life;
 ## Understanding the Map
 
 The focal point of this map is, of course, the Cross-Bronx Expressway. The line of the Expressway anchors the connecting lines flowing outwards, all of which lead to a point or polygon. Each point represents a place or event related to the Bronx displacement events, while the polygons map areas that were particularly affected by specific factors. By looking at the relationship of the polygons to each other, a correlation between these two displacement events starts to become fairly obvious; the points within the Bronx serve to contextualize this relationship further.
+> ##### What the Map Doesn't Show
+>
+>Unfortunately, the map is not capable of accurately mapping the demographic changes and fully tracking the flow of people in and out of the Bronx, especially during the fires. This is in part due to technological limitations, but also in large part due to the fact that there simply are not comprehensive enough records. Due to the chaos of the time and the fact that many families were displaced multiple times, often in fairly quick succession, the records of where people went and settled permanently are incredibly limited. Even though it is not explicitly mapped, it is incredibly important to keep in consideration the demographic shift from primarily Jewish, Italian, and Irish residents in the 1940s to a majority African-American and Puerto Rican population by the 1960s. The major similarity between why these manmade displacement events were feasible was because both of them happened to communities that were not lining the pockets of those in power.
+>
 
 ## Spatial Analysis of Bronx Infrastructure
 
@@ -18,9 +22,9 @@ The Cross-Bronx Expressway was connected to other places within the Bronx by int
 
 One of the main things that the map shows is the connection between the most severe economic areas of impact from the Cross-Bronx Expressway and the areas with the most affected housing stock from the fires of the 1970s. Notably, the areas with the most economic consequences from the Expressway were the areas that later engaged in "planned shrinkage", the purposeful closure of essential municipal infrastructure (such as firehouses) to push people away from an area. This demonstrates that the consequences of the Expressway were direct and necessary predecessors to the conditions that created the arson epidemic in the Bronx.
 
-> ### Heading within Block Quote?
+> ##### What the Map Doesn't Show
 >
->This demonstrates that the consequences of the Expressway were direct and necessary predecessors to the conditions that created the arson epidemic in the Bronx.
+>Unfortunately, the map is not capable of accurately mapping the demographic changes and fully tracking the flow of people in and out of the Bronx, especially during the fires. This is in part due to technological limitations, but also in large part due to the fact that there simply are not comprehensive enough records. Due to the chaos of the time and the fact that many families were displaced multiple times, often in fairly quick succession, the records of where people went and settled permanently are incredibly limited. Even though it is not explicitly mapped, it is incredibly important to keep in consideration the demographic shift from primarily Jewish, Italian, and Irish residents in the 1940s to a majority African-American and Puerto Rican population by the 1960s. The major similarity between why these manmade displacement events were feasible was because both of them happened to communities that were not lining the pockets of those in power.
 >
 > Author, *Title* (Year), page.[^3]
 
