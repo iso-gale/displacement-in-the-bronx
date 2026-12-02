@@ -42,11 +42,20 @@ The Cross-Bronx Expressway was, in theory, something meant to connect people. In
 
 *One of the most expensive interchanges to build on the Cross-Bronx Expressway.*[^10]
 
+The areas hardest hit by the insurance fraud fires (and resulting fleeing) align heavily on the map with the South Bronx, an Economic Impact Area. Notably, the areas with the most economic consequences from the Expressway were the areas that later engaged in “planned shrinkage”[^11], the purposeful closure of essential municipal infrastructure (such as firehouses) to push people away from an area. The insurance fires had already started in earnest as city officials made the decision to shut down firehouses and cut municipal budgets.
+
+>“The late twentieth century gave rise to a horrifying dynamic, throughout the country but especially in the South Bronx, whereby owners had reason to burn their buildings and few people in power had reason to care.”
+>
+>Immerwahr, “Did Racial Capitalism Set the Bronx on Fire?", 2025 [^12]
+
 [^6]: Syedda, Qudsiya. “A Split City: The Destruction of the South Bronx.” Environmental Inequality History in America. Accessed October 12, 2026. https://ejhistory.com/cross-bronx-expressway/.
 [^7]: Syedda, “A Split City”.
 [^8]: “Historical Survey.” Bronx Synagogues - Historical Survey. Accessed September 29, 2026. http://www.bronxsynagogues.org/ic/bronxsyn/survey.html.
 [^9]: “The Past, Present and Future of the Cross Bronx Expressway,” FORDHAM POLITICAL REVIEW, October 17, 2025, https://fordhampoliticalreview.org/the-past-present-and-future-of-the-cross-bronx-expressway/.
 [^10]: The National Archives
+[^11]: “Urban Desertification, Public Health and Public Order: ‘Planned Shrinkage’, Violent Death, Substance Abuse and AIDS in the Bronx.” National Center for Biotechnology Information. https://pubmed.ncbi.nlm.nih.gov/2244222/.
+[^12]: Immerwahr, “Did Racial Capitalism Set the Bronx on Fire?”.
+
 
 ## Credits
 One of the best sources for this project has been Born in Flames by Bench Ansfield. It is one of the definitive works of scholarship on the Bronx fires, and has been immensely helpful in guiding my research. I have also used The Powerbroker by Robert Caro, a fantastic history of New York infrastructure and biography of Robert Moses in one. Beyond these two exhaustive sources, I have utilized myriad articles from a variety of sources (the best of which will be included in the resources tab), as well as accessing digitized lists and census data to assist with putting numbers to estimated locations and tracking municipal closures. 
