@@ -57,7 +57,7 @@ The last aspect of the map I would like to highlight is the overlap of the polyg
 Despite written word being able to communicate a logical cause and effect fairly easily, there is an argument to be made for being able to visualize the spatial relationships involved. With every additional point I added to this map, there was a stronger understanding and tie to the story I was trying to tell, as opposed to writing a linear narrative. Seeing how clearly these two displacement events overlapped spatially is something that simply cannot be achieved in the same way with any other medium.
 
 
-<img src=" images/hip_hop_fires.jpg" style="max-width: 100%; height: auto; width: 500px;"> 
+<img src=" images/hip_hop_fires_map.jpg" style="max-width: 100%; height: auto; width: 500px;"> 
 
 *A map showing the percentage of housing units lost in each individual subsection of the Bronx as well as key places for the flourishing hip hop scene.*[^15]
 
