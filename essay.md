@@ -24,7 +24,7 @@ Displacement events are an unfortunate but not entirely uncommon aspect of life;
 
 The Bronx insurance fires were largely caused by landlords deliberately setting their own buildings on fire for insurance payouts. FAIR plans (Fair Access to Insurance Requirements) were state-backed insurance programs created to keep property insurance available in cities after insurers threatened to withdraw, while preventing race and location from being used to deny coverage. In practice, coverage remained worse and more expensive in Black and Latino neighborhoods, and inflated fire-insurance policies could give landlords a financial incentive to burn buildings.⁠⁠ In disinvested neighborhoods, buildings could be worth little on the mortgage market but insured for much more so arson could be more profitable than maintaining or selling them. Weak investigation and enforcement let the practice continue, while insurers could absorb or pass on losses.⁠ Incredibly callously, policymakers watched the Bronx burn and accused the tenants of setting their own homes ablaze, due to a mixture of racism, classism, and apathy.⁠[^4]
 
-[^4] https://metropolitics.org/The-Burning-of-the-Bronx-Reconstructing-a-Decade-of-Abandonment-Arson-and.html⁠
+[^4]: https://metropolitics.org/The-Burning-of-the-Bronx-Reconstructing-a-Decade-of-Abandonment-Arson-and.html⁠
 
 ## Understanding the Map
 
