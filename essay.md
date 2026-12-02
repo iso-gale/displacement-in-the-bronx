@@ -54,6 +54,8 @@ The last aspect of the map I would like to highlight is the overlap of the polyg
 
 *Art on a burnt-out building on Charlotte Street, a road that came to be known nationally as a symbol of urban decay.*[^14]
 
+Despite written word being able to communicate a logical cause and effect fairly easily, there is an argument to be made for being able to visualize the spatial relationships involved. With every additional point I added to this map, there was a stronger understanding and tie to the story I was trying to tell, as opposed to writing a linear narrative. Seeing how clearly these two displacement events overlapped spatially is something that simply cannot be achieved in the same way with any other medium.
+
 [^6]: Syedda, Qudsiya. “A Split City: The Destruction of the South Bronx.” Environmental Inequality History in America. Accessed October 12, 2026. https://ejhistory.com/cross-bronx-expressway/.
 [^7]: Syedda, “A Split City”.
 [^8]: “Historical Survey.” Bronx Synagogues - Historical Survey. Accessed September 29, 2026. http://www.bronxsynagogues.org/ic/bronxsyn/survey.html.
