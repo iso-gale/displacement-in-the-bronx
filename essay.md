@@ -6,7 +6,14 @@ title: Spatial Analysis of Bronx Infrastructure
 
 ## Introduction
 
-Displacement events are an unfortunate but not entirely uncommon aspect of life; it is by no means a ridiculous thought that someone may be displaced once in their years by something beyond their control. What _is_ uncommon is for two major manmade displacement events to happen within a thirty year span. The Bronx, between the mid 1940s to the late 1970s, experienced not only an almost entire demographic turnover, but also the fleeing of residents en-masse, with some areas losing up to two-thirds of their residents.[^1] This is due to two major displacement events: the construction of the Cross-Bronx Expressway starting in 1948, and the Bronx insurance fires starting in the early 1970s. I, along with a growing number of scholars, are of the opinion that the socioeconomic ramifications of the Cross-Bronx Expressway directly led to the conditions under which the insurance fraud fires in the Bronx were born; that is to say, the first displacement event was a necessary precursor to creating the second.
+Displacement events are an unfortunate but not entirely uncommon aspect of life; it is by no means a ridiculous thought that someone may be displaced once in their years by something beyond their control. What _is_ uncommon is for two major manmade displacement events to happen within a thirty year span. The Bronx, between the mid 1940s to the late 1970s, experienced not only an almost entire demographic turnover, but also the fleeing of residents en-masse, with some areas losing up to two-thirds of their residents.[^1] This is due to two major displacement events: the construction of the Cross-Bronx Expressway starting in 1948, and the Bronx insurance fires starting in the early 1970s. I, along with a growing number of scholars, are of the opinion that the socioeconomic ramifications of the Cross-Bronx Expressway directly led to the conditions under which the insurance fraud fires in the Bronx were born; that is to say, the first displacement event was a necessary precursor to creating the second. 
+
+> “The immolation of the Bronx was all the more staggering because, a generation before, it had been filled with upwardly mobile residents in sturdy homes.”
+>
+> Immerwahr, *The New Yorker*, 2025 [^2]
+
+[^1}:
+[^2]: Daniel Immerwahr, “Did Racial Capitalism Set the Bronx on Fire?,” The New Yorker, August 18, 2025, https://www.newyorker.com/magazine/2025/08/25/born-in-flames-the-business-of-arson-and-the-remaking-of-the-american-city-bench-ansfield-book-review.
 
 ## Understanding the Map
 
